@@ -14,6 +14,8 @@
 csv/
 data/
 data_sold/
+# Saved models hold training sales (nearby-sales lookup, ZIP summaries); rebuild with scripts/train_final_model.py
+models/
 
 # Internship documents are confidential and contain FTP credentials
 documents/

@@ -1,0 +1,9 @@
+# Project settings for `streamlit run app.py`
+[browser]
+gatherUsageStats = false   # do not send usage statistics to Streamlit
+
+[server]
+headless = true            # do not open a browser tab automatically
+
+[client]
+toolbarMode = "minimal"    # hide developer menu items such as "Deploy"
