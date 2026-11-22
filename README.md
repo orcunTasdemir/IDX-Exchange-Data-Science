@@ -45,7 +45,7 @@ Predicting `ClosePrice` (final sale price) for California single-family homes fr
 
 ## Data
 
-Monthly `CRMLSSold<YYYYMM>.csv` and `CRMLSListing<YYYYMM>.csv` files from the IDX Exchange FTP (`/raw/California`). Field definitions follow the Trestle Property metadata. Current snapshot: sold closings from January 2024 through April 2026.
+Monthly `CRMLSSold<YYYYMM>.csv` and `CRMLSListing<YYYYMM>.csv` files from the IDX Exchange FTP (`/raw/California`). Field definitions follow the Trestle Property metadata. The Week 1 pull scripts in `py/` read the IDX Exchange token URL from the `IDX_TRESTLE_TOKEN_URL` environment variable, so no access key is stored in the repo. Current snapshot: sold closings from January 2024 through April 2026.
 
 **Data is not committed.** Put the CSV files in a local `csv/` folder at the repo root. `.gitignore` blocks all data files. For Week 6, also run `python scripts/download_school_districts.py` once to fetch the school-district boundaries into `data/external/`.
 
