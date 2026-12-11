@@ -1,6 +1,6 @@
 # California Property Close Price Prediction
 
-IDX Exchange Data Science Internship, Fall 2026.
+IDX Exchange Data Science Internship, Fall 2026. Group project, led by Orcun Tasdemir.
 
 This project predicts `ClosePrice`, the final sale price, of a California single-family home from facts known before it sells: size, lot, rooms, age, location and a few features such as a pool. It uses CRMLS sold listings from January 2024 to April 2026. The final model is a LightGBM gradient-boosted tree model. On April 2026, a month it never saw during training or tuning, it priced half of the 12,248 test homes within **7.0%** of their sale price and 64% within 10%. A Streamlit app turns the model into a price estimate with a likely range.
 
